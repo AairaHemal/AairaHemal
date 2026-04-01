@@ -15,17 +15,9 @@ I am a passionate developer focused on building efficient, scalable applications
 
 ---
 
----
-
-## 📊 My GitHub Stats
-
-![Aaira's GitHub stats](https://github-readme-stats.vercel.app/api?username=AairaHemal&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AairaHemal&layout=compact&theme=radical)
-
----
-
 ## 🌱 Currently Learning
 - Advanced Memory Management in C++ (Smart Pointers & RAII).
+- Building DSA projects using C++.
 - Building REST APIs with high-concurrency backends.
 - Contribution to Open Source projects.
 
